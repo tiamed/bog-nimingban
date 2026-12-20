@@ -4,7 +4,9 @@ import { registerRootComponent } from "expo";
 import { LogBox } from "react-native";
 
 import App from "./App";
+import { patchAndroidTimingAnimation } from "./utils/patchAndroidTimingAnimation";
 
+patchAndroidTimingAnimation();
 LogBox.ignoreLogs(["Require cycle:", "EasingNode"]);
 
 // registerRootComponent calls AppRegistry.registerComponent('main', () => App);
